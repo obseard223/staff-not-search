@@ -1,0 +1,1 @@
+The Brain: the crew's shared record of decisions and evidence. Write an entry when something lands (use ../../templates/BRAIN_ENTRY.md). After each event, add <EVENT>_RECORD.md: every job → solved/blocked/parked, the route or the wall, pointers to receipts.
